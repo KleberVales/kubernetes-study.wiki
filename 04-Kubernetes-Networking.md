@@ -162,5 +162,53 @@ Different controllers may offer unique features, performance optimizations, or i
     - Configuration can get complex.
     - Annotation-heavy (less declarative compared to newer controllers).
 
+### Traefik Ingress Controller
+
+- A modern, cloud-native reverse proxy and load balancer.
+- Designed for simplicity and dynamic configuration.
+- Features:
+    - Automatic service discovery.
+    - Native support for Let’s Encrypt (auto TLS certificates).
+    - Built-in observability (metrics, dashboards).
+    - Supports multiple backends (Kubernetes, Docker, Consul, etc.).
+- Pros:
+    - Easy to configure, declarative CRDs (Custom Resource Definitions).
+    - Strong focus on developer experience.
+    - Great for microservices and dynamic environments.
+- Cons:
+    - Slightly less mature than NGINX in enterprise adoption.
+    - Some advanced features may differ from NGINX.
+
+### Comparison Table
+| Feature        | NGINX Ingress Controller        | Traefik Ingress Controller        |
+|----------------|----------------------------------|-----------------------------------|
+| Popularity     | Very high, widely used           | Growing, modern choice            |
+| TLS/SSL        | Supported (manual setup)         | Native Let’s Encrypt support      |
+| Config style   | Annotations-heavy                | Declarative CRDs                  |
+| Observability  | Requires extra setup             | Built-in dashboard & metrics      |
+| Ecosystem      | Large, mature                    | Smaller but rapidly evolving      |
+| Best for       | Enterprises, stable apps         | Cloud-native, microservices       |
+
+### Example: Deploying NGINX Ingress Controller
+```Yaml
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: example-ingress
+  annotations:
+    nginx.ingress.kubernetes.io/rewrite-target: /
+spec:
+  rules:
+  - host: myapp.example.com
+    http:
+      paths:
+      - path: /foo
+        pathType: Prefix
+        backend:
+          service:
+            name: foo-service
+            port:
+              number: 80
+```
 
 
