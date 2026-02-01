@@ -29,7 +29,8 @@ Additionally, each node contains essential components:
 - Kube-proxy → handles networking and traffic balancing between pods and services.
 - Container Runtime (e.g., Docker, containerd) → executes containers.
 
-## 🧭 Deployment
+# 🧭 Deployment
 
 - A cluster can contain one master node (Control Plane) and several worker nodes (Data Plane)
 - Can be deployed on-premises or on cloud providers, like Oracle Cloud Infrastructure (OCI)
+
