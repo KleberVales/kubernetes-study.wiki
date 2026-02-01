@@ -211,4 +211,57 @@ spec:
               number: 80
 ```
 
+# DNS in Kubernetes
+
+In Kubernetes, DNS is the backbone of service discovery—every Service and Pod gets a DNS record so workloads can communicate using stable names instead of changing IPs. This makes it easy to connect microservices reliably inside the cluster.
+
+### What is DNS in Kubernetes?
+
+- DNS (Domain Name System) in Kubernetes provides name resolution for Services and Pods.
+- Instead of using ephemeral IP addresses, workloads can connect using predictable hostnames.
+- Kubernetes automatically creates DNS records when you define Services or Pods.
+
+### How DNS Works in Kubernetes
+
+- CoreDNS (default DNS server in modern Kubernetes) runs inside the cluster.
+- When a Service or Pod is created, Kubernetes publishes DNS information to CoreDNS.
+- Kubelet configures each Pod’s DNS settings so containers can resolve names.
+- Pods can query DNS names like my-service.my-namespace.svc.cluster.local.
+
+### DNS Naming Conventions
+
+- Service DNS format:
+```code
+<service-name>.<namespace>.svc.cluster.local
+```
+Example: api-service.prod.svc.cluster.local
+
+- Pod DNS format (less common, usually for debugging):
+```code
+<pod-ip>.<namespace>.pod.cluster.local
+```
+
+- Search paths: By default, a Pod’s DNS search list includes:
+
+    - Its own namespace
+    - The cluster’s default domain (cluster.local)
+
+### Example
+
+Suppose you have a Service named backend in the namespace production:
+
+- DNS name: backend.production.svc.cluster.local
+- Any Pod in the cluster can connect to it using this hostname, regardless of IP changes.
+
+### Why DNS Matters in Kubernetes
+
+- Service discovery: Applications can find each other without hardcoding IPs.
+- Scalability: DNS automatically updates when pods scale up/down.
+- Namespace isolation: DNS queries respect namespaces, preventing accidental cross-namespace access.
+- Flexibility: Supports both internal communication and external name mapping (via ExternalName Services).
+
+
+
+
+
 
