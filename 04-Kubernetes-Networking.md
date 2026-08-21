@@ -1,42 +1,42 @@
-# Services
+# 1. Services
 
-### What is a Service?
-### Types of Services
-### How Services Work
-### Example YAML
+## 1.1 What is a Service?
+## 1.2 Types of Services
+## 1.3 How Services Work
+## 1.4 Example YAML
 
-# Ingress
+# 2. Ingress
 
-### What is Ingress?
-### Key Features of Ingress
-### How Ingress Works
-### Example YAML
-### Why Ingress Matters
+## 2.1 What is Ingress?
+## 2.2 Key Features of Ingress
+## 2.3 How Ingress Works
+## 2.4 Example YAML
+## 2.5 Why Ingress Matters
 
-# Ingress Controller (Nginx, Traefik)
+# 3. Ingress Controller (Nginx, Traefik)
 
-### What is an Ingress Controller?
-### NGINX Ingress Controller
-### Traefik Ingress Controller
-### Comparison Table
-### Example: Deploying NGINX Ingress Controller
+## 3.1 What is an Ingress Controller?
+## 3.2 NGINX Ingress Controller
+## 3.3 Traefik Ingress Controller
+## 3.4 Comparison Table
+## 3.5 Example: Deploying NGINX Ingress Controller
 
-# DNS in Kubernetes
+# 4. DNS in Kubernetes
 
-### What is DNS in Kubernetes?
-### How DNS Works in Kubernetes
-### DNS Naming Conventions
-### Example
-### Why DNS Matters in Kubernetes
+## 4.1 What is DNS in Kubernetes?
+## 4.2 How DNS Works in Kubernetes
+## 4.3 DNS Naming Conventions
+## 4.4 Example
+## 4.5 Why DNS Matters in Kubernetes
 
-# Communication Between Pods
+# 5. Communication Between Pods
 
-### Core Principles of Pod-to-Pod Communication
-### How Pods Communicate
-### Role of Services in Pod Communication
-### Example Scenario
-### Pod Communication Flow
-### Why This Matters
+## 5.1 Core Principles of Pod-to-Pod Communication
+## 5.2 How Pods Communicate
+## 5.3 Role of Services in Pod Communication
+## 5.4 Example Scenario
+## 5.5 Pod Communication Flow
+## 5.6 Why This Matters
 
 
 ---
