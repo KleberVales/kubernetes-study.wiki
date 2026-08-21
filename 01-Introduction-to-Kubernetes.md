@@ -1,4 +1,15 @@
-# What is Kubernetes?
+# 1. What is Kubernetes?
+
+# 2. Docker
+
+---
+
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+---
+
+
+# 1. What is Kubernetes?
 
 Kubernetes (also called K8s) is an open-source platform for managing containerized workloads and services, offering declarative configuration and automation.
 
@@ -24,4 +35,4 @@ Kubernetes acts as an orchestra conductor:
 - Monitors container health and replaces failed ones.
 - Automatically scales according to load.
 
-# Docker
+# 2. Docker
