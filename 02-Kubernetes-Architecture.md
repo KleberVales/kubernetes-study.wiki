@@ -3,7 +3,7 @@
 ## 1.1 Control Plane
 ## 1.2 Data Plane (Worker Nodes)
 
-# 2. Deployment
+## 1.3 Deployment
 
 
 ---
