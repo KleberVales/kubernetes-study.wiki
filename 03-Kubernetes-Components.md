@@ -1,6 +1,38 @@
 # Application in the cluster (logical objects)
 
 ## 2. Pod
+## 3. Service
+## 4. Ingress
+## 5. Deployment
+## 6. ConfigMap
+## 7. Secret
+## 8. Volumes
+## 9. StatefulSets
+
+# 🔑 Control Plane Components
+
+## 1. API Server
+## 2. etcd
+## 3. Kube-scheduler
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Application in the cluster (logical objects)
+
+## 2. Pod
 - Basic unit of Kubernetes.
 - Groups containers, storage, and network IP.
 - Usually contains one main container, but can have sidecars (e.g., logs, proxy).
