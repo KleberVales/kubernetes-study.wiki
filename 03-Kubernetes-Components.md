@@ -1,19 +1,27 @@
-# Application in the cluster (logical objects)
+# 1. Application in the cluster (logical objects)
 
-## 2. Pod
-## 3. Service
-## 4. Ingress
-## 5. Deployment
-## 6. ConfigMap
-## 7. Secret
-## 8. Volumes
-## 9. StatefulSets
+## 1.1 Pod
+## 1.2 Service
+## 1.3 Ingress
+## 1.4  Deployment
+## 1.5 ConfigMap
+## 1.6 Secret
+## 1.7 Volumes
+## 1.8 StatefulSets
 
-# 🔑 Control Plane Components
+# 2. Control Plane Components
 
-## 1. API Server
-## 2. etcd
-## 3. Kube-scheduler
+## 2.1 API Server
+## 2.2 etcd
+## 2.3 Kube-scheduler
+## 2.4 Controller Manager
+## 2.5 Cloud Controller Manager
+
+# 3. Worker Node Components
+
+## 3.1 Kubelet
+## 3.2 Kube-proxy
+## 3.3 Container Runtime
 
 
 
@@ -21,6 +29,9 @@
 
 
 
+---
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+---
 
 
 
